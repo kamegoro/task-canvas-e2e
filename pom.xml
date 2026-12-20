@@ -19,7 +19,7 @@
         <!-- WireMock 3.13.2 (latest stable) still ships vulnerable transitive versions; pin patched ones -->
         <jetty.version>12.1.16</jetty.version>
         <jackson.version>2.23.0</jackson.version>
-        <httpclient5.version>5.6.5</httpclient5.version>
+        <httpclient5.version>5.7</httpclient5.version>
     </properties>
 
     <dependencyManagement>
